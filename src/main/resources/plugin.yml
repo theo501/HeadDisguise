@@ -1,0 +1,5 @@
+name: HeadDisguise
+version: 1.0.0
+main: dev.headdisguise.HeadDisguise
+api-version: "26.1"
+description: Wear a player's head to take their skin and name.
